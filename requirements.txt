@@ -1,0 +1,7 @@
+PyQt5>=5.15.0
+pysqlcipher3>=1.0.0
+python-xlib>=0.31
+keyring>=23.0.0
+secretstorage>=3.3.0
+Pillow>=9.0.0
+cryptography>=3.4.0

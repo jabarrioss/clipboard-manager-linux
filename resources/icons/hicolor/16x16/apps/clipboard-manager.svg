@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+  <!-- Classic clipboard icon with paper -->
+  <path d="M 5 2 L 11 2 L 11 3 L 12 3 L 12 13 L 4 13 L 4 3 L 5 3 Z M 6 3 L 6 4 L 10 4 L 10 3 Z" 
+        fill="currentColor" 
+        stroke="none"/>
+  <!-- Paper lines to indicate content -->
+  <path d="M 6 6 L 10 6 M 6 8 L 10 8 M 6 10 L 9 10" 
+        stroke="currentColor" 
+        stroke-width="0.5" 
+        fill="none" 
+        opacity="0.6"/>
+</svg>

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Clipboard Manager
+Comment=Encrypted clipboard history with sensitive data detection
+Icon=clipboard-manager
+Exec=/home/jhonny/Documentos/www/personal/clipboardshit/start-clipboardmanager.sh
+Terminal=false
+Categories=Utility;System;
+Keywords=clipboard;copy;paste;history;
+StartupNotify=false
+X-GNOME-Autostart-enabled=true
